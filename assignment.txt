@@ -1,0 +1,39 @@
+for Each    vs   for of
+
+for Each =>  an array method basically executes a certain function on every element of the array  (break - continue doesn't work inside it )
+
+
+for of => loop syntax (await - break - continue ) can be used 
+
+use for each when it is a simple function needed to execute on every element of the array (every other case use for of)
+use for of when the logic is more complex and i need to use (await - break -continue)
+
+----------------------------------------------------------------------------
+
+Hoisting => it is when java script takes every variable or const and declares it at the beginning of the code (without initialization) { except when the scope is local it is declared at the top of the scope ) 
+
+temporal dead Zone => it is the zone between the declared variable or const(using hoisting) and the initialization 
+let in TDZ => reference error
+const in TDZ => reference error
+var in TDZ => undefined
+
+------------------------------------------------------------------------------
+== vs ===
+
+== checks if the value is equal regardless of the type ex: 5 == "5" (true) , 5 == 5 (true)
+
+=== checks if the value and the type are equal   ex: 5==="5" (false) , 5 === 5 (true)
+
+---------------------------------------------------------------------------------
+Try-catch => a way to handle runtime errors without crashing the program
+how it works? 
+the code inside try is executed as normal once an error happens the execution stops immediately and runs the catch code
+
+----------------------------------------------------------------------------------
+
+conversion vs coercion
+
+both indicate a change in the type of a value 
+
+conversion => changing the type manually  ex: string() method 
+coercion => the automatic change built in JavaScript ex: "salma" + 5 => salma5 ( the 5 is converted into a string ) 
